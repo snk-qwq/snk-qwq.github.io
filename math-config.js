@@ -25,8 +25,7 @@ window.MathJax = {
     disc: '\\operatorname{disc}',
     vol: '\\operatorname{vol}',
     covol: '\\operatorname{covol}',
-    n: ['\\lVert #1\\rVert', 1],
-    dm: '\\,\\mathrm{d}^{\\times}',
+    dm: '\\,\\mathrm{d}^{\\times}'
     }
   }
 };
