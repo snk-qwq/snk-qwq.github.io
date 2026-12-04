@@ -21,6 +21,7 @@ window.MathJax = {
     Sha: '\\mathrm{III}',
     Hom: '\\mathrm{Hom}',
     Res: '\\mathrm{Res}',
+    Sch: '\\mathcal{S}',
     disc: '\\operatorname{disc}',
     vol: '\\operatorname{vol}',
     covol: '\\operatorname{covol}'
