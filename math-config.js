@@ -24,7 +24,9 @@ window.MathJax = {
     Sch: '\\mathcal{S}',
     disc: '\\operatorname{disc}',
     vol: '\\operatorname{vol}',
-    covol: '\\operatorname{covol}'
+    covol: '\\operatorname{covol}',
+    n: ['\\lVert #1\\rVert', 1],
+    dm: '\\,\\mathrm{d}^{\\times}',
     }
   }
 };
